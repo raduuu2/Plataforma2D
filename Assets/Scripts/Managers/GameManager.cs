@@ -8,7 +8,7 @@ public class GameManager : MonoBehaviour
 
     public int puntos = 0;
 
-    public int vidas = 3;
+    public int vidas = 5;
 
     public int monedas = 0;
 
